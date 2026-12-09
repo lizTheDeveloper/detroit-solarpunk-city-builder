@@ -15,9 +15,9 @@
   },
   "dependencies": {
     "@turf/turf": "^7.3.5",
-    "maplibre-gl": "^5.24.0",
+    "maplibre-gl": "^5.24.1",
     "pmtiles": "^4.4.1",
-    "posthog-js": "^1.372.9",
+    "posthog-js": "^1.458.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "react-map-gl": "^8.1.1"
@@ -38,7 +38,7 @@
     "jsdom": "^29.1.1",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.2",
-    "vite": "^8.0.10",
-    "vitest": "^4.1.5"
+    "vite": "^8.4.2",
+    "vitest": "^4.1.11"
   }
 }
